@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;dpp-backend&apos; to &apos;dpp-backend-1&apos;&#x0A;- Original element: &apos;dpp-backend&apos;&#x0A;- Renamed element: &apos;dpp-backend&apos;&#x0A;- Update references to refactored element" description="Rename Java project &apos;dpp-backend&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=dpp-backend" name="dpp-backend-1" references="true" stamp="1758257573152" version="1.0"/>
+</session>
